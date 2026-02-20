@@ -1,1 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — ML Engineering</title>
+  <style>
+    :root { --w: 980px; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; background:#fafafa; color:#111; }
+    header { background:#111; color:#fff; padding: 36px 18px; }
+    main { max-width: var(--w); margin: 0 auto; padding: 22px 18px 60px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .sub { opacity:.9; line-height:1.4; }
+    .card { background:#fff; border:1px solid #e6e6e6; border-radius:16px; padding:18px; margin:16px 0; box-shadow: 0 1px 10px rgba(0,0,0,.04); }
+    .grid { display:grid; grid-template-columns: 1.2fr .8fr; gap: 14px; }
+    @media (max-width: 880px){ .grid{ grid-template-columns:1fr; } }
+    .tag { display:inline-block; background:#f1f1f1; border:1px solid #e4e4e4; padding:6px 10px; border-radius:999px; margin:6px 6px 0 0; font-size: 13px;}
+    ul { margin: 10px 0 0 18px; }
+    a { color:#0b57d0; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color:#444; font-size:14px; line-height:1.5; }
+    .kpi { display:grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px;}
+    .kpi div { background:#fafafa; border:1px solid #eee; border-radius:12px; padding:12px; }
+    .kpi .n { font-weight:700; font-size:16px; }
+    .footer { margin-top: 26px; color:#666; font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <main>
+      <h1>ML Engineering Portfolio</h1>
+      <div class="sub">
+        ML Engineer • Dipl.-Ing. Technologiemanagement • Certified Product & Project Manager<br/>
+        Fokus: produktionsnahe ML-Workflows, Evaluation, Reproducibility & Deployment
+      </div>
+    </main>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Projekt: Chest X-ray Classification (COVID vs Non-COVID)</h2>
+      <p class="muted">
+        Ziel: Aufbau einer nachvollziehbaren End-to-End Demo für medizinisches Decision Support (nur zu Lern-/Demo-Zwecken),
+        inkl. Modellvergleich, Threshold-Optimierung und Explainability.
+      </p>
+
+      <div class="grid">
+        <div>
+          <h3>Mein Beitrag</h3>
+          <ul>
+            <li>Training & Evaluation eines eigenen CNN (ProCNN) sowie Transfer Learning Vergleich (u. a. ResNet50)</li>
+            <li>Modellvergleich mit Metriken (Precision/Recall/F1, Macro-F1) und bewusster Threshold-Strategie (High-Recall Fokus)</li>
+            <li>Explainability mit Grad-CAM zur visuellen Plausibilisierung der Modellentscheidung</li>
+            <li>Deployment einer interaktiven Demo mit Streamlit (Upload/Beispielbilder, Threshold-Slider, Vorhersage)</li>
+            <li>Reproduzierbarkeit: klare Projektstruktur, Artefakt-Pfade, Ergebnis-Exports (CSV) und Docker-Setup</li>
+          </ul>
+
+          <h3>Ergebnis (Beispiel)</h3>
+          <div class="kpi">
+            <div><div class="n">Macro-F1</div><div class="muted">~0.93 (Test)</div></div>
+            <div><div class="n">Recall (COVID)</div><div class="muted">~0.91 (Test)</div></div>
+            <div><div class="n">Demo</div><div class="muted">Streamlit App</div></div>
+          </div>
+
+          <p class="muted" style="margin-top:10px;">
+            Hinweis: Zahlen können je nach Split/Run variieren. Die Demo dient dem Verständnis von ML-Workflows und ist keine medizinische Diagnose.
+          </p>
+        </div>
+
+        <div>
+          <h3>Tech Stack</h3>
+          <div>
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">CNN / Transfer Learning</span>
+            <span class="tag">Evaluation (F1, Recall)</span>
+            <span class="tag">Thresholding</span>
+            <span class="tag">Grad-CAM</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Git</span>
+          </div>
+
+          <h3 style="margin-top:16px;">Artefakte</h3>
+          <ul>
+            <li><b>Code:</b> (GitHub Repo-Link hier einfügen)</li>
+            <li><b>Demo/Screenshots:</b> (Link oder Bilder einfügen)</li>
+            <li><b>Slides:</b> (optional)</li>
+          </ul>
+
+          <h3 style="margin-top:16px;">Rolle</h3>
+          <p class="muted">End-to-end: Datenhandling, Modellierung, Evaluation, Explainability, Demo-Deployment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Über mich</h2>
+      <p class="muted">
+        Ich baue ML-Lösungen, die nicht nur im Notebook funktionieren, sondern als verständliche, messbare und wartbare Systeme
+        im Produktkontext nutzbar werden. Durch Technologiemanagement + Produktmanagement kann ich Anforderungen sauber übersetzen,
+        Prioritäten setzen und Engineering pragmatisch liefern.
+      </p>
+    </section>
+
+    <div class="footer">
+      © Portfolio — zuletzt aktualisiert: <!-- optional --> 2026
+    </div>
+  </main>
+</body>
+</html>
 
